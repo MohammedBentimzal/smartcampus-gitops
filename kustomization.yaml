@@ -8,10 +8,10 @@ resources:
 images:
   - name: smartcampus-frontend
     newName: acrsmartcampusd3d4e2835487.azurecr.io/smartcampus-frontend
-    newTag: build-14-f7ad541280a3
+    newTag: build-16-e9ce2454096a
   - name: smartcampus-backend
     newName: acrsmartcampusd3d4e2835487.azurecr.io/smartcampus-backend
-    newTag: build-14-f7ad541280a3
+    newTag: build-16-e9ce2454096a
   - name: postgres
     newName: acrsmartcampusd3d4e2835487.azurecr.io/postgres
     newTag: 16-alpine
